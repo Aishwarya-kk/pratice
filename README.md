@@ -1,2 +1,2 @@
 # pratice
-this is based on practice 
+this is based on practice session.
